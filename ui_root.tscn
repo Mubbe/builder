@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dqmcev1u0t4w0"]
+
+[ext_resource type="Script" uid="uid://drbxls75hhtxh" path="res://Ui_Root.cs" id="1_78erl"]
+
+[node name="Ui_Root" type="Control" unique_id=436875572 node_paths=PackedStringArray("button", "label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_78erl")
+button = NodePath("Button")
+label = NodePath("Label")
+
+[node name="Button" type="Button" parent="." unique_id=470295340]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Chest"
+
+[node name="Label" type="Label" parent="." unique_id=1317172973]
+layout_mode = 0
+offset_left = 0.99999994
+offset_top = 31.0
+offset_right = 70.0
+offset_bottom = 54.0
+scale = Vector2(0.47999966, 0.64)
+text = "content::"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=296887286]
+
+[connection signal="pressed" from="Button" to="." method="OnButtonPressed"]
